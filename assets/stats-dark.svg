@@ -23,27 +23,32 @@
 <text x="39" y="210" font-size="22" font-weight="700" fill="#e6edf3" style="font-variant-numeric:tabular-nums">47</text>
 <rect x="229" y="158" width="192" height="68" rx="10" fill="#161b22" stroke="#30363d"/>
 <text x="243" y="182" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#8b949e">Contributions (1y)</text>
-<text x="243" y="210" font-size="22" font-weight="700" fill="#e6edf3" style="font-variant-numeric:tabular-nums">179</text>
+<text x="243" y="210" font-size="22" font-weight="700" fill="#e6edf3" style="font-variant-numeric:tabular-nums">563</text>
 <text x="465" y="92" font-size="13" font-weight="600" fill="#e6edf3">top languages</text>
-<text x="465" y="122" font-size="12.5" fill="#e6edf3">Rust</text>
-<rect x="575" y="112" width="185" height="10" rx="5" fill="#21262d"/>
-<rect x="575" y="112" width="68" height="10" rx="5" fill="#dea584"/>
+<g transform="translate(465,108)"><rect x="7.5" y="0.5" width="3" height="4.5" rx="1" fill="#dea584" transform="rotate(0 9 9)"/><rect x="7.5" y="0.5" width="3" height="4.5" rx="1" fill="#dea584" transform="rotate(45 9 9)"/><rect x="7.5" y="0.5" width="3" height="4.5" rx="1" fill="#dea584" transform="rotate(90 9 9)"/><rect x="7.5" y="0.5" width="3" height="4.5" rx="1" fill="#dea584" transform="rotate(135 9 9)"/><rect x="7.5" y="0.5" width="3" height="4.5" rx="1" fill="#dea584" transform="rotate(180 9 9)"/><rect x="7.5" y="0.5" width="3" height="4.5" rx="1" fill="#dea584" transform="rotate(225 9 9)"/><rect x="7.5" y="0.5" width="3" height="4.5" rx="1" fill="#dea584" transform="rotate(270 9 9)"/><rect x="7.5" y="0.5" width="3" height="4.5" rx="1" fill="#dea584" transform="rotate(315 9 9)"/><circle cx="9" cy="9" r="5.8" fill="#dea584"/><text x="9" y="12" font-size="7.5" font-weight="700" fill="#1f2328" text-anchor="middle">R</text></g>
+<text x="490" y="122" font-size="12.5" fill="#e6edf3">Rust</text>
+<rect x="590" y="112" width="170" height="10" rx="5" fill="#21262d"/>
+<rect x="590" y="112" width="63" height="10" rx="5" fill="#dea584"/>
 <text x="855" y="122" font-size="12" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">36.8%</text>
-<text x="465" y="150" font-size="12.5" fill="#e6edf3">Java</text>
-<rect x="575" y="140" width="185" height="10" rx="5" fill="#21262d"/>
-<rect x="575" y="140" width="38" height="10" rx="5" fill="#e76f00"/>
+<g transform="translate(465,136)"><path d="M6.5 1.5c-1 1.8 1 2.7 0 4.5M11 1.5c-1 1.8 1 2.7 0 4.5" fill="none" stroke="#e76f00" stroke-width="1.3" stroke-linecap="round"/><path d="M2.5 7.5h12l-1.4 8a2.2 2.2 0 0 1-2.2 1.8H6.1a2.2 2.2 0 0 1-2.2-1.8Z" fill="#ffffff" stroke="#e76f00" stroke-width="1.2"/><path d="M14.5 9h.6a2.7 2.7 0 0 1 0 5.4h-1" fill="none" stroke="#e76f00" stroke-width="1.2"/></g>
+<text x="490" y="150" font-size="12.5" fill="#e6edf3">Java</text>
+<rect x="590" y="140" width="170" height="10" rx="5" fill="#21262d"/>
+<rect x="590" y="140" width="35" height="10" rx="5" fill="#e76f00"/>
 <text x="855" y="150" font-size="12" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">20.8%</text>
-<text x="465" y="178" font-size="12.5" fill="#e6edf3">C++</text>
-<rect x="575" y="168" width="185" height="10" rx="5" fill="#21262d"/>
-<rect x="575" y="168" width="32" height="10" rx="5" fill="#f34b7d"/>
+<g transform="translate(465,164)"><rect x="1" y="3" width="16" height="12" rx="3" fill="#00599c"/><text x="9" y="12" font-size="7.5" font-weight="700" fill="#ffffff" text-anchor="middle">C++</text></g>
+<text x="490" y="178" font-size="12.5" fill="#e6edf3">C++</text>
+<rect x="590" y="168" width="170" height="10" rx="5" fill="#21262d"/>
+<rect x="590" y="168" width="29" height="10" rx="5" fill="#f34b7d"/>
 <text x="855" y="178" font-size="12" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">17.3%</text>
-<text x="465" y="206" font-size="12.5" fill="#e6edf3">JavaScript</text>
-<rect x="575" y="196" width="185" height="10" rx="5" fill="#21262d"/>
-<rect x="575" y="196" width="25" height="10" rx="5" fill="#f1e05a"/>
+<g transform="translate(465,192)"><rect x="0" y="0" width="18" height="18" rx="3" fill="#f1e05a"/><text x="15.5" y="15" font-size="7.5" font-weight="700" fill="#1f2328" text-anchor="end">JS</text></g>
+<text x="490" y="206" font-size="12.5" fill="#e6edf3">JavaScript</text>
+<rect x="590" y="196" width="170" height="10" rx="5" fill="#21262d"/>
+<rect x="590" y="196" width="23" height="10" rx="5" fill="#f1e05a"/>
 <text x="855" y="206" font-size="12" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">13.6%</text>
-<text x="465" y="234" font-size="12.5" fill="#e6edf3">PowerShell</text>
-<rect x="575" y="224" width="185" height="10" rx="5" fill="#21262d"/>
-<rect x="575" y="224" width="8" height="10" rx="5" fill="#5391fe"/>
+<g transform="translate(465,220)"><circle cx="9" cy="9" r="8.5" fill="#5391fe"/><text x="9" y="12" font-size="7" font-weight="700" fill="#ffffff" font-family="Consolas, monospace" text-anchor="middle">&gt;_</text></g>
+<text x="490" y="234" font-size="12.5" fill="#e6edf3">PowerShell</text>
+<rect x="590" y="224" width="170" height="10" rx="5" fill="#21262d"/>
+<rect x="590" y="224" width="8" height="10" rx="5" fill="#5391fe"/>
 <text x="855" y="234" font-size="12" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">4.3%</text>
 <text x="25" y="248" font-size="11" fill="#8b949e">pull requests and languages from the github api</text>
 </svg>

@@ -10,7 +10,7 @@
 
 ## about
 
-building silence ac, a screensharing tool for games. small clients, tools, random experiments
+small clients, tools, random experiments
 
 ## stack
 
