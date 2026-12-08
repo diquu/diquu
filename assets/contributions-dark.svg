@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="574" viewBox="0 0 880 574" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" role="img">
+<rect x="0.5" y="0.5" width="879" height="573" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="34" font-size="20" font-weight="600" fill="#e6edf3">contributions</text>
+<text x="24" y="54" font-size="13" fill="#8b949e">external repos with pull requests by diquu</text>
+<circle cx="32" cy="80" r="5" fill="#dea584"/>
+<text x="46" y="85" font-size="14" font-weight="600" fill="#e6edf3">dalance/procs</text>
+<text x="310" y="85" font-size="13" fill="#8b949e">A modern replacement for ps written in Rust</text>
+<rect x="650" y="74" width="140" height="12" rx="6" fill="#21262d"/>
+<rect x="650" y="74" width="140" height="12" rx="6" fill="#3fb950"/>
+<text x="856" y="85" font-size="13" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">5 pull requests</text>
+<circle cx="32" cy="118" r="5" fill="#dea584"/>
+<text x="46" y="123" font-size="14" font-weight="600" fill="#e6edf3">gitui-org/gitui</text>
+<text x="310" y="123" font-size="13" fill="#8b949e">Blazing fast terminal-ui for git written in rust</text>
+<rect x="650" y="112" width="140" height="12" rx="6" fill="#21262d"/>
+<rect x="650" y="112" width="140" height="12" rx="6" fill="#3fb950"/>
+<text x="856" y="123" font-size="13" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">5 pull requests</text>
+<circle cx="32" cy="156" r="5" fill="#dea584"/>
+<text x="46" y="161" font-size="14" font-weight="600" fill="#e6edf3">serenity-rs/serenity</text>
+<text x="310" y="161" font-size="13" fill="#8b949e">A Rust library for the Discord API.</text>
+<rect x="650" y="150" width="140" height="12" rx="6" fill="#21262d"/>
+<rect x="650" y="150" width="140" height="12" rx="6" fill="#3fb950"/>
+<text x="856" y="161" font-size="13" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">5 pull requests</text>
+<circle cx="32" cy="194" r="5" fill="#dea584"/>
+<text x="46" y="199" font-size="14" font-weight="600" fill="#e6edf3">sharkdp/hyperfine</text>
+<text x="310" y="199" font-size="13" fill="#8b949e">A command-line benchmarking tool</text>
+<rect x="650" y="188" width="140" height="12" rx="6" fill="#21262d"/>
+<rect x="650" y="188" width="140" height="12" rx="6" fill="#3fb950"/>
+<text x="856" y="199" font-size="13" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">5 pull requests</text>
+<circle cx="32" cy="232" r="5" fill="#dea584"/>
+<text x="46" y="237" font-size="14" font-weight="600" fill="#e6edf3">twilight-rs/twilight</text>
+<text x="310" y="237" font-size="13" fill="#8b949e">Powerful, flexible, and scalable ecosystem of…</text>
+<rect x="650" y="226" width="140" height="12" rx="6" fill="#21262d"/>
+<rect x="650" y="226" width="140" height="12" rx="6" fill="#3fb950"/>
+<text x="856" y="237" font-size="13" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">5 pull requests</text>
+<circle cx="32" cy="270" r="5" fill="#dea584"/>
+<text x="46" y="275" font-size="14" font-weight="600" fill="#e6edf3">wezterm/wezterm</text>
+<text x="310" y="275" font-size="13" fill="#8b949e">A GPU-accelerated cross-platform terminal…</text>
+<rect x="650" y="264" width="140" height="12" rx="6" fill="#21262d"/>
+<rect x="650" y="264" width="140" height="12" rx="6" fill="#3fb950"/>
+<text x="856" y="275" font-size="13" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">5 pull requests</text>
+<circle cx="32" cy="308" r="5" fill="#dea584"/>
+<text x="46" y="313" font-size="14" font-weight="600" fill="#e6edf3">VRonGitHub/RustCord</text>
+<text x="310" y="313" font-size="13" fill="#8b949e">Lightweight native Discord client for Windows…</text>
+<rect x="650" y="302" width="140" height="12" rx="6" fill="#21262d"/>
+<rect x="650" y="302" width="112" height="12" rx="6" fill="#3fb950"/>
+<text x="856" y="313" font-size="13" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">4 pull requests</text>
+<circle cx="32" cy="346" r="5" fill="#dea584"/>
+<text x="46" y="351" font-size="14" font-weight="600" fill="#e6edf3">m4b/goblin</text>
+<text x="310" y="351" font-size="13" fill="#8b949e">An impish, cross-platform binary parsing crate…</text>
+<rect x="650" y="340" width="140" height="12" rx="6" fill="#21262d"/>
+<rect x="650" y="340" width="56" height="12" rx="6" fill="#3fb950"/>
+<text x="856" y="351" font-size="13" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">2 pull requests</text>
+<circle cx="32" cy="384" r="5" fill="#dea584"/>
+<text x="46" y="389" font-size="14" font-weight="600" fill="#e6edf3">alacritty/alacritty</text>
+<text x="310" y="389" font-size="13" fill="#8b949e">A cross-platform, OpenGL terminal emulator.</text>
+<rect x="650" y="378" width="140" height="12" rx="6" fill="#21262d"/>
+<rect x="650" y="378" width="28" height="12" rx="6" fill="#3fb950"/>
+<text x="856" y="389" font-size="13" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">1 pull request</text>
+<circle cx="32" cy="422" r="5" fill="#dea584"/>
+<text x="46" y="427" font-size="14" font-weight="600" fill="#e6edf3">ClementTsang/bottom</text>
+<text x="310" y="427" font-size="13" fill="#8b949e">Yet another cross-platform graphical…</text>
+<rect x="650" y="416" width="140" height="12" rx="6" fill="#21262d"/>
+<rect x="650" y="416" width="28" height="12" rx="6" fill="#3fb950"/>
+<text x="856" y="427" font-size="13" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">1 pull request</text>
+<circle cx="32" cy="460" r="5" fill="#dea584"/>
+<text x="46" y="465" font-size="14" font-weight="600" fill="#e6edf3">eza-community/eza</text>
+<text x="310" y="465" font-size="13" fill="#8b949e">A modern alternative to ls</text>
+<rect x="650" y="454" width="140" height="12" rx="6" fill="#21262d"/>
+<rect x="650" y="454" width="28" height="12" rx="6" fill="#3fb950"/>
+<text x="856" y="465" font-size="13" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">1 pull request</text>
+<circle cx="32" cy="498" r="5" fill="#dea584"/>
+<text x="46" y="503" font-size="14" font-weight="600" fill="#e6edf3">nushell/nushell</text>
+<text x="310" y="503" font-size="13" fill="#8b949e">A new type of shell</text>
+<rect x="650" y="492" width="140" height="12" rx="6" fill="#21262d"/>
+<rect x="650" y="492" width="28" height="12" rx="6" fill="#3fb950"/>
+<text x="856" y="503" font-size="13" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">1 pull request</text>
+<circle cx="32" cy="536" r="5" fill="#dea584"/>
+<text x="46" y="541" font-size="14" font-weight="600" fill="#e6edf3">starship/starship</text>
+<text x="310" y="541" font-size="13" fill="#8b949e">The minimal, blazing-fast, and infinitely…</text>
+<rect x="650" y="530" width="140" height="12" rx="6" fill="#21262d"/>
+<rect x="650" y="530" width="28" height="12" rx="6" fill="#3fb950"/>
+<text x="856" y="541" font-size="13" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">1 pull request</text>
+</svg>
