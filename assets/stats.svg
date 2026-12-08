@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" role="img">
+<rect x="0.5" y="0.5" width="879" height="259" rx="12" fill="#ffffff" stroke="#d8dee4"/>
+<rect x="25" y="22" width="7" height="7" rx="1.5" fill="#eaeef2"/>
+<rect x="34" y="22" width="7" height="7" rx="1.5" fill="#40c463"/>
+<rect x="43" y="22" width="7" height="7" rx="1.5" fill="#30a14e"/>
+<rect x="25" y="31" width="7" height="7" rx="1.5" fill="#9be9a8"/>
+<rect x="34" y="31" width="7" height="7" rx="1.5" fill="#30a14e"/>
+<rect x="43" y="31" width="7" height="7" rx="1.5" fill="#eaeef2"/>
+<rect x="25" y="40" width="7" height="7" rx="1.5" fill="#40c463"/>
+<rect x="34" y="40" width="7" height="7" rx="1.5" fill="#9be9a8"/>
+<rect x="43" y="40" width="7" height="7" rx="1.5" fill="#40c463"/>
+<text x="62" y="40" font-size="19" font-weight="600" fill="#1f2328">stats</text>
+<text x="62" y="60" font-size="12.5" fill="#59636e">@diquu · updated weekly</text>
+<line x1="440" y1="78" x2="440" y2="226" stroke="#d8dee4"/>
+<rect x="25" y="78" width="192" height="68" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
+<text x="39" y="102" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#59636e">Public repos</text>
+<text x="39" y="130" font-size="22" font-weight="700" fill="#1f2328" style="font-variant-numeric:tabular-nums">32</text>
+<rect x="229" y="78" width="192" height="68" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
+<text x="243" y="102" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#59636e">Stars</text>
+<text x="243" y="130" font-size="22" font-weight="700" fill="#1f2328" style="font-variant-numeric:tabular-nums">0</text>
+<rect x="25" y="158" width="192" height="68" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
+<text x="39" y="182" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#59636e">Pull requests</text>
+<text x="39" y="210" font-size="22" font-weight="700" fill="#1f2328" style="font-variant-numeric:tabular-nums">45</text>
+<rect x="229" y="158" width="192" height="68" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
+<text x="243" y="182" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#59636e">Contributions (1y)</text>
+<text x="243" y="210" font-size="22" font-weight="700" fill="#1f2328" style="font-variant-numeric:tabular-nums">559</text>
+<text x="465" y="92" font-size="13" font-weight="600" fill="#1f2328">top languages</text>
+<text x="465" y="122" font-size="12.5" fill="#1f2328">Rust</text>
+<rect x="575" y="112" width="185" height="10" rx="5" fill="#eaeef2"/>
+<rect x="575" y="112" width="68" height="10" rx="5" fill="#dea584"/>
+<text x="855" y="122" font-size="12" fill="#59636e" text-anchor="end" style="font-variant-numeric:tabular-nums">36.8%</text>
+<text x="465" y="150" font-size="12.5" fill="#1f2328">Java</text>
+<rect x="575" y="140" width="185" height="10" rx="5" fill="#eaeef2"/>
+<rect x="575" y="140" width="38" height="10" rx="5" fill="#e76f00"/>
+<text x="855" y="150" font-size="12" fill="#59636e" text-anchor="end" style="font-variant-numeric:tabular-nums">20.8%</text>
+<text x="465" y="178" font-size="12.5" fill="#1f2328">C++</text>
+<rect x="575" y="168" width="185" height="10" rx="5" fill="#eaeef2"/>
+<rect x="575" y="168" width="32" height="10" rx="5" fill="#f34b7d"/>
+<text x="855" y="178" font-size="12" fill="#59636e" text-anchor="end" style="font-variant-numeric:tabular-nums">17.3%</text>
+<text x="465" y="206" font-size="12.5" fill="#1f2328">JavaScript</text>
+<rect x="575" y="196" width="185" height="10" rx="5" fill="#eaeef2"/>
+<rect x="575" y="196" width="25" height="10" rx="5" fill="#f1e05a"/>
+<text x="855" y="206" font-size="12" fill="#59636e" text-anchor="end" style="font-variant-numeric:tabular-nums">13.6%</text>
+<text x="465" y="234" font-size="12.5" fill="#1f2328">PowerShell</text>
+<rect x="575" y="224" width="185" height="10" rx="5" fill="#eaeef2"/>
+<rect x="575" y="224" width="8" height="10" rx="5" fill="#5391fe"/>
+<text x="855" y="234" font-size="12" fill="#59636e" text-anchor="end" style="font-variant-numeric:tabular-nums">4.3%</text>
+<text x="25" y="248" font-size="11" fill="#59636e">pull requests and languages from the github api</text>
+</svg>
