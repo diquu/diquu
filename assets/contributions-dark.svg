@@ -10,27 +10,28 @@
 <rect x="34" y="40" width="7" height="7" rx="1.5" fill="#006d32"/>
 <rect x="43" y="40" width="7" height="7" rx="1.5" fill="#26a641"/>
 <text x="62" y="40" font-size="19" font-weight="600" fill="#e6edf3">contributions</text>
-<text x="62" y="60" font-size="12.5" fill="#8b949e">16 repos · 44 pull requests</text>
+<text x="62" y="60" font-size="12.5" fill="#8b949e">16 repos · 46 pull requests</text>
 <rect x="25" y="78" width="270" height="58" rx="10" fill="#161b22" stroke="#30363d"/>
-<circle cx="48" cy="97" r="11" fill="#0969da"/>
-<text x="48" y="101" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">DA</text>
-<text x="67" y="101" font-size="13" font-weight="600" fill="#e6edf3">dalance/procs</text>
-<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(245,90) scale(0.9)" fill="#8b949e"/>
-<text x="283" y="101" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">6.4k</text>
+<circle cx="48" cy="97" r="11" fill="#57606a"/>
+<text x="48" y="101" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">TR</text>
+<text x="67" y="101" font-size="13" font-weight="600" fill="#e6edf3">twilight-rs/twilight</text>
+<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(251,90) scale(0.9)" fill="#8b949e"/>
+<text x="283" y="101" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">896</text>
 <rect x="37" y="116" width="10" height="10" rx="2" fill="#56d364"/>
 <rect x="50" y="116" width="10" height="10" rx="2" fill="#56d364"/>
 <rect x="63" y="116" width="10" height="10" rx="2" fill="#56d364"/>
 <rect x="76" y="116" width="10" height="10" rx="2" fill="#56d364"/>
 <rect x="89" y="116" width="10" height="10" rx="2" fill="#56d364"/>
-<text x="114" y="126" font-size="11.5" fill="#8b949e" style="font-variant-numeric:tabular-nums">5 pull requests</text>
+<rect x="102" y="116" width="10" height="10" rx="2" fill="#56d364"/>
+<text x="127" y="126" font-size="11.5" fill="#8b949e" style="font-variant-numeric:tabular-nums">6 pull requests</text>
 <circle cx="251" cy="122" r="3.5" fill="#dea584"/>
 <text x="283" y="126" font-size="11" fill="#8b949e" text-anchor="end">Rust</text>
 <rect x="305" y="78" width="270" height="58" rx="10" fill="#161b22" stroke="#30363d"/>
-<circle cx="328" cy="97" r="11" fill="#0550ae"/>
-<text x="328" y="101" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">GO</text>
-<text x="347" y="101" font-size="13" font-weight="600" fill="#e6edf3">gitui-org/gitui</text>
-<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(519,90) scale(0.9)" fill="#8b949e"/>
-<text x="563" y="101" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">22.7k</text>
+<circle cx="328" cy="97" r="11" fill="#0969da"/>
+<text x="328" y="101" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">DA</text>
+<text x="347" y="101" font-size="13" font-weight="600" fill="#e6edf3">dalance/procs</text>
+<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(525,90) scale(0.9)" fill="#8b949e"/>
+<text x="563" y="101" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">6.4k</text>
 <rect x="317" y="116" width="10" height="10" rx="2" fill="#56d364"/>
 <rect x="330" y="116" width="10" height="10" rx="2" fill="#56d364"/>
 <rect x="343" y="116" width="10" height="10" rx="2" fill="#56d364"/>
@@ -40,11 +41,11 @@
 <circle cx="531" cy="122" r="3.5" fill="#dea584"/>
 <text x="563" y="126" font-size="11" fill="#8b949e" text-anchor="end">Rust</text>
 <rect x="585" y="78" width="270" height="58" rx="10" fill="#161b22" stroke="#30363d"/>
-<circle cx="608" cy="97" r="11" fill="#d1242f"/>
-<text x="608" y="101" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">SR</text>
-<text x="627" y="101" font-size="13" font-weight="600" fill="#e6edf3">serenity-rs/serenity</text>
-<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(805,90) scale(0.9)" fill="#8b949e"/>
-<text x="843" y="101" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">5.7k</text>
+<circle cx="608" cy="97" r="11" fill="#0550ae"/>
+<text x="608" y="101" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">GO</text>
+<text x="627" y="101" font-size="13" font-weight="600" fill="#e6edf3">gitui-org/gitui</text>
+<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(799,90) scale(0.9)" fill="#8b949e"/>
+<text x="843" y="101" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">22.7k</text>
 <rect x="597" y="116" width="10" height="10" rx="2" fill="#56d364"/>
 <rect x="610" y="116" width="10" height="10" rx="2" fill="#56d364"/>
 <rect x="623" y="116" width="10" height="10" rx="2" fill="#56d364"/>
@@ -55,10 +56,10 @@
 <text x="843" y="126" font-size="11" fill="#8b949e" text-anchor="end">Rust</text>
 <rect x="25" y="146" width="270" height="58" rx="10" fill="#161b22" stroke="#30363d"/>
 <circle cx="48" cy="165" r="11" fill="#d1242f"/>
-<text x="48" y="169" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">SH</text>
-<text x="67" y="169" font-size="13" font-weight="600" fill="#e6edf3">sharkdp/hyperfine</text>
-<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(239,158) scale(0.9)" fill="#8b949e"/>
-<text x="283" y="169" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">29.5k</text>
+<text x="48" y="169" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">SR</text>
+<text x="67" y="169" font-size="13" font-weight="600" fill="#e6edf3">serenity-rs/serenity</text>
+<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(245,158) scale(0.9)" fill="#8b949e"/>
+<text x="283" y="169" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">5.7k</text>
 <rect x="37" y="184" width="10" height="10" rx="2" fill="#56d364"/>
 <rect x="50" y="184" width="10" height="10" rx="2" fill="#56d364"/>
 <rect x="63" y="184" width="10" height="10" rx="2" fill="#56d364"/>
@@ -68,11 +69,11 @@
 <circle cx="251" cy="190" r="3.5" fill="#dea584"/>
 <text x="283" y="194" font-size="11" fill="#8b949e" text-anchor="end">Rust</text>
 <rect x="305" y="146" width="270" height="58" rx="10" fill="#161b22" stroke="#30363d"/>
-<circle cx="328" cy="165" r="11" fill="#57606a"/>
-<text x="328" y="169" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">TR</text>
-<text x="347" y="169" font-size="13" font-weight="600" fill="#e6edf3">twilight-rs/twilight</text>
-<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(531,158) scale(0.9)" fill="#8b949e"/>
-<text x="563" y="169" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">896</text>
+<circle cx="328" cy="165" r="11" fill="#d1242f"/>
+<text x="328" y="169" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">SH</text>
+<text x="347" y="169" font-size="13" font-weight="600" fill="#e6edf3">sharkdp/hyperfine</text>
+<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(519,158) scale(0.9)" fill="#8b949e"/>
+<text x="563" y="169" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">29.5k</text>
 <rect x="317" y="184" width="10" height="10" rx="2" fill="#56d364"/>
 <rect x="330" y="184" width="10" height="10" rx="2" fill="#56d364"/>
 <rect x="343" y="184" width="10" height="10" rx="2" fill="#56d364"/>
@@ -101,74 +102,75 @@
 <text x="67" y="237" font-size="13" font-weight="600" fill="#e6edf3">VRonGitHub/RustCord</text>
 <polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(251,226) scale(0.9)" fill="#8b949e"/>
 <text x="283" y="237" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">695</text>
-<rect x="37" y="252" width="10" height="10" rx="2" fill="#56d364"/>
-<rect x="50" y="252" width="10" height="10" rx="2" fill="#56d364"/>
-<rect x="63" y="252" width="10" height="10" rx="2" fill="#56d364"/>
-<rect x="76" y="252" width="10" height="10" rx="2" fill="#56d364"/>
+<rect x="37" y="252" width="10" height="10" rx="2" fill="#39d353"/>
+<rect x="50" y="252" width="10" height="10" rx="2" fill="#39d353"/>
+<rect x="63" y="252" width="10" height="10" rx="2" fill="#39d353"/>
+<rect x="76" y="252" width="10" height="10" rx="2" fill="#39d353"/>
 <text x="101" y="262" font-size="11.5" fill="#8b949e" style="font-variant-numeric:tabular-nums">4 pull requests</text>
 <circle cx="251" cy="258" r="3.5" fill="#dea584"/>
 <text x="283" y="262" font-size="11" fill="#8b949e" text-anchor="end">Rust</text>
 <rect x="305" y="214" width="270" height="58" rx="10" fill="#161b22" stroke="#30363d"/>
-<circle cx="328" cy="233" r="11" fill="#9a6700"/>
-<text x="328" y="237" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">M4</text>
-<text x="347" y="237" font-size="13" font-weight="600" fill="#e6edf3">m4b/goblin</text>
-<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(525,226) scale(0.9)" fill="#8b949e"/>
-<text x="563" y="237" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">1.6k</text>
-<rect x="317" y="252" width="10" height="10" rx="2" fill="#39d353"/>
-<rect x="330" y="252" width="10" height="10" rx="2" fill="#39d353"/>
+<circle cx="328" cy="233" r="11" fill="#1a7f37"/>
+<text x="328" y="237" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">EC</text>
+<text x="347" y="237" font-size="13" font-weight="600" fill="#e6edf3">eza-community/eza</text>
+<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(519,226) scale(0.9)" fill="#8b949e"/>
+<text x="563" y="237" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">24.4k</text>
+<rect x="317" y="252" width="10" height="10" rx="2" fill="#26a641"/>
+<rect x="330" y="252" width="10" height="10" rx="2" fill="#26a641"/>
 <text x="355" y="262" font-size="11.5" fill="#8b949e" style="font-variant-numeric:tabular-nums">2 pull requests</text>
 <circle cx="531" cy="258" r="3.5" fill="#dea584"/>
 <text x="563" y="262" font-size="11" fill="#8b949e" text-anchor="end">Rust</text>
 <rect x="585" y="214" width="270" height="58" rx="10" fill="#161b22" stroke="#30363d"/>
-<circle cx="608" cy="233" r="11" fill="#d1242f"/>
-<text x="608" y="237" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">AL</text>
-<text x="627" y="237" font-size="13" font-weight="600" fill="#e6edf3">alacritty/alacritty</text>
-<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(799,226) scale(0.9)" fill="#8b949e"/>
-<text x="843" y="237" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">66.6k</text>
+<circle cx="608" cy="233" r="11" fill="#9a6700"/>
+<text x="608" y="237" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">M4</text>
+<text x="627" y="237" font-size="13" font-weight="600" fill="#e6edf3">m4b/goblin</text>
+<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(805,226) scale(0.9)" fill="#8b949e"/>
+<text x="843" y="237" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">1.6k</text>
 <rect x="597" y="252" width="10" height="10" rx="2" fill="#26a641"/>
-<text x="622" y="262" font-size="11.5" fill="#8b949e" style="font-variant-numeric:tabular-nums">1 pull request</text>
+<rect x="610" y="252" width="10" height="10" rx="2" fill="#26a641"/>
+<text x="635" y="262" font-size="11.5" fill="#8b949e" style="font-variant-numeric:tabular-nums">2 pull requests</text>
 <circle cx="811" cy="258" r="3.5" fill="#dea584"/>
 <text x="843" y="262" font-size="11" fill="#8b949e" text-anchor="end">Rust</text>
 <rect x="25" y="282" width="270" height="58" rx="10" fill="#161b22" stroke="#30363d"/>
-<circle cx="48" cy="301" r="11" fill="#bc4c00"/>
-<text x="48" y="305" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">AX</text>
-<text x="67" y="305" font-size="13" font-weight="600" fill="#e6edf3">axios/axios</text>
-<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(233,294) scale(0.9)" fill="#8b949e"/>
-<text x="283" y="305" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">109.6k</text>
+<circle cx="48" cy="301" r="11" fill="#d1242f"/>
+<text x="48" y="305" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">AL</text>
+<text x="67" y="305" font-size="13" font-weight="600" fill="#e6edf3">alacritty/alacritty</text>
+<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(239,294) scale(0.9)" fill="#8b949e"/>
+<text x="283" y="305" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">66.6k</text>
 <rect x="37" y="320" width="10" height="10" rx="2" fill="#26a641"/>
 <text x="62" y="330" font-size="11.5" fill="#8b949e" style="font-variant-numeric:tabular-nums">1 pull request</text>
-<circle cx="215" cy="326" r="3.5" fill="#f1e05a"/>
-<text x="283" y="330" font-size="11" fill="#8b949e" text-anchor="end">JavaScript</text>
+<circle cx="251" cy="326" r="3.5" fill="#dea584"/>
+<text x="283" y="330" font-size="11" fill="#8b949e" text-anchor="end">Rust</text>
 <rect x="305" y="282" width="270" height="58" rx="10" fill="#161b22" stroke="#30363d"/>
-<circle cx="328" cy="301" r="11" fill="#d1242f"/>
-<text x="328" y="305" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">CL</text>
-<text x="347" y="305" font-size="13" font-weight="600" fill="#e6edf3">ClementTsang/bottom</text>
-<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(519,294) scale(0.9)" fill="#8b949e"/>
-<text x="563" y="305" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">14.5k</text>
+<circle cx="328" cy="301" r="11" fill="#bc4c00"/>
+<text x="328" y="305" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">AX</text>
+<text x="347" y="305" font-size="13" font-weight="600" fill="#e6edf3">axios/axios</text>
+<polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(513,294) scale(0.9)" fill="#8b949e"/>
+<text x="563" y="305" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">109.6k</text>
 <rect x="317" y="320" width="10" height="10" rx="2" fill="#26a641"/>
 <text x="342" y="330" font-size="11.5" fill="#8b949e" style="font-variant-numeric:tabular-nums">1 pull request</text>
-<circle cx="531" cy="326" r="3.5" fill="#dea584"/>
-<text x="563" y="330" font-size="11" fill="#8b949e" text-anchor="end">Rust</text>
+<circle cx="495" cy="326" r="3.5" fill="#f1e05a"/>
+<text x="563" y="330" font-size="11" fill="#8b949e" text-anchor="end">JavaScript</text>
 <rect x="585" y="282" width="270" height="58" rx="10" fill="#161b22" stroke="#30363d"/>
-<circle cx="608" cy="301" r="11" fill="#bc4c00"/>
-<text x="608" y="305" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">DE</text>
-<text x="627" y="305" font-size="13" font-weight="600" fill="#e6edf3">Devolutions/UniGetUI</text>
+<circle cx="608" cy="301" r="11" fill="#d1242f"/>
+<text x="608" y="305" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">CL</text>
+<text x="627" y="305" font-size="13" font-weight="600" fill="#e6edf3">ClementTsang/bottom</text>
 <polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(799,294) scale(0.9)" fill="#8b949e"/>
-<text x="843" y="305" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">27.6k</text>
+<text x="843" y="305" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">14.5k</text>
 <rect x="597" y="320" width="10" height="10" rx="2" fill="#26a641"/>
 <text x="622" y="330" font-size="11.5" fill="#8b949e" style="font-variant-numeric:tabular-nums">1 pull request</text>
-<circle cx="823" cy="326" r="3.5" fill="#8b949e"/>
-<text x="843" y="330" font-size="11" fill="#8b949e" text-anchor="end">C#</text>
+<circle cx="811" cy="326" r="3.5" fill="#dea584"/>
+<text x="843" y="330" font-size="11" fill="#8b949e" text-anchor="end">Rust</text>
 <rect x="25" y="350" width="270" height="58" rx="10" fill="#161b22" stroke="#30363d"/>
-<circle cx="48" cy="369" r="11" fill="#1a7f37"/>
-<text x="48" y="373" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">EC</text>
-<text x="67" y="373" font-size="13" font-weight="600" fill="#e6edf3">eza-community/eza</text>
+<circle cx="48" cy="369" r="11" fill="#bc4c00"/>
+<text x="48" y="373" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">DE</text>
+<text x="67" y="373" font-size="13" font-weight="600" fill="#e6edf3">Devolutions/UniGetUI</text>
 <polygon points="6,0.5 7.8,4.2 11.8,4.6 8.8,7.4 9.7,11.3 6,9.2 2.3,11.3 3.2,7.4 0.2,4.6 4.2,4.2" transform="translate(239,362) scale(0.9)" fill="#8b949e"/>
-<text x="283" y="373" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">24.4k</text>
+<text x="283" y="373" font-size="11" fill="#8b949e" text-anchor="end" style="font-variant-numeric:tabular-nums">27.6k</text>
 <rect x="37" y="388" width="10" height="10" rx="2" fill="#26a641"/>
 <text x="62" y="398" font-size="11.5" fill="#8b949e" style="font-variant-numeric:tabular-nums">1 pull request</text>
-<circle cx="251" cy="394" r="3.5" fill="#dea584"/>
-<text x="283" y="398" font-size="11" fill="#8b949e" text-anchor="end">Rust</text>
+<circle cx="263" cy="394" r="3.5" fill="#8b949e"/>
+<text x="283" y="398" font-size="11" fill="#8b949e" text-anchor="end">C#</text>
 <rect x="305" y="350" width="270" height="58" rx="10" fill="#161b22" stroke="#30363d"/>
 <circle cx="328" cy="369" r="11" fill="#d1242f"/>
 <text x="328" y="373" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">IA</text>
