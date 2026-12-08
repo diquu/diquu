@@ -189,31 +189,20 @@ def banner(p):
     return "\n".join(parts)
 
 
-stack_tiles = [
-    ("Rust", "Rs", "#dea584", "#1f2328"),
-    ("Java", "J", "#f33715", "#ffffff"),
-    ("TypeScript", "TS", "#3178c6", "#ffffff"),
-    ("JavaScript", "JS", "#f1e05a", "#1f2328"),
-    ("C++", "C++", "#00599c", "#ffffff"),
-    ("React", "Re", "#61dafb", "#0d1117"),
-]
+stack_tiles = ["Rust", "Java", "TypeScript", "JavaScript", "C++", "React"]
 
 
 def stack(p):
     parts = card(104, p)
-    for i, (name, glyph, color, glyph_color) in enumerate(stack_tiles):
+    for i, name in enumerate(stack_tiles):
         x = 25 + i * 140
         parts.append(
             f'<rect x="{x}" y="20" width="130" height="64" rx="12" fill="{p["tile"]}" '
             f'stroke="{p["tile_border"]}"/>'
         )
-        parts.append(f'<circle cx="{x + 65}" cy="40" r="14" fill="{color}"/>')
+        parts.append(f'<g transform="translate({x + 49},26) scale(1.8)">{lang_icon(name, 0, 0)}</g>')
         parts.append(
-            f'<text x="{x + 65}" y="44" font-size="10" font-weight="700" fill="{glyph_color}" '
-            f'text-anchor="middle">{glyph}</text>'
-        )
-        parts.append(
-            f'<text x="{x + 65}" y="72" font-size="12.5" font-weight="600" fill="{p["title"]}" '
+            f'<text x="{x + 65}" y="74" font-size="12.5" font-weight="600" fill="{p["title"]}" '
             f'text-anchor="middle">{name}</text>'
         )
     parts.append("</svg>")
@@ -279,6 +268,13 @@ def lang_icon(name, x, y):
             '<path d="M3 15c4 1.6 9 1.6 13-1" fill="none" stroke="#00add8" stroke-width="1.4" '
             'stroke-linecap="round"/>'
         )
+    elif name == "React":
+        for angle in (0, 60, 120):
+            g.append(
+                f'<ellipse cx="9" cy="9" rx="8" ry="3.1" fill="none" stroke="#61dafb" '
+                f'stroke-width="1.3" transform="rotate({angle} 9 9)"/>'
+            )
+        g.append('<circle cx="9" cy="9" r="2" fill="#61dafb"/>')
     elif name == "Python":
         g.append('<circle cx="7" cy="7" r="5" fill="#3572a5"/>')
         g.append('<circle cx="11" cy="11" r="5" fill="#ffcf3f"/>')
