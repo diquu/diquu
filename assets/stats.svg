@@ -23,7 +23,7 @@
 <text x="39" y="210" font-size="22" font-weight="700" fill="#1f2328" style="font-variant-numeric:tabular-nums">45</text>
 <rect x="229" y="158" width="192" height="68" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
 <text x="243" y="182" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#59636e">Contributions (1y)</text>
-<text x="243" y="210" font-size="22" font-weight="700" fill="#1f2328" style="font-variant-numeric:tabular-nums">559</text>
+<text x="243" y="210" font-size="22" font-weight="700" fill="#1f2328" style="font-variant-numeric:tabular-nums">176</text>
 <text x="465" y="92" font-size="13" font-weight="600" fill="#1f2328">top languages</text>
 <text x="465" y="122" font-size="12.5" fill="#1f2328">Rust</text>
 <rect x="575" y="112" width="185" height="10" rx="5" fill="#eaeef2"/>
