@@ -7,6 +7,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 README = (ROOT / "README.md").read_text(encoding="utf-8")
 
+PRIVATE_OK = {"https://github.com/diquu/SSA-Downloader"}
+
 urls = sorted(set(re.findall(r"https?://[^\s\"'<>),]+", README)))
 local_refs = sorted(set(re.findall(r"assets/[A-Za-z0-9._/-]+", README)))
 
@@ -17,6 +19,9 @@ for ref in local_refs:
         failures.append(f"missing local asset: {ref}")
 
 for url in urls:
+    if url in PRIVATE_OK:
+        print(f"skipped (private repo): {url}")
+        continue
     req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "check-profile"})
     try:
         with urllib.request.urlopen(req, timeout=15) as resp:

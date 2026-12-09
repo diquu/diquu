@@ -10,18 +10,20 @@
 
 ## about
 
-small clients, tools, random experiments
+Building tools for Minecraft screenshare checks. Open-source projects below, plus private work on the same problem.
 
 ## projects
 
-- [unslopped](https://github.com/diquu/unslopped) — one gate for any output a human reads
-- [SSA-Downloader](https://github.com/diquu/SSA-Downloader) — screenshare tool downloader for Windows
-- [FakerFinder](https://github.com/diquu/FakerFinder) — PowerShell screenshare check for a clean PC
-- [ascii-anim](https://github.com/diquu/ascii-anim) — terminal animations in Python, Rust and C++
+| Project | What it does | Latest release |
+| --- | --- | --- |
+| [unslopped](https://github.com/diquu/unslopped) | One gate for any output a human reads | v1.1.0 |
+| [SSA-Downloader](https://github.com/diquu/SSA-Downloader) | Screenshare tool downloader for Windows | v2.2.0 |
+| [FakerFinder](https://github.com/diquu/FakerFinder) | PowerShell screenshare check for a clean PC | v0.1.2 |
+| [ascii-anim](https://github.com/diquu/ascii-anim) | Terminal animations in Python, Rust and C++ | v0.2.0 |
 
 ## stack
 
-whatever the thing needs
+Rust · C++ · Python · PowerShell · JavaScript
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diquu/diquu/main/assets/stack-dark.svg"/>
@@ -48,3 +50,5 @@ whatever the thing needs
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diquu/diquu/main/assets/discord-dark.svg"/>
   <img src="https://raw.githubusercontent.com/diquu/diquu/main/assets/discord.svg" alt="discord diquuuu" width="100%"/>
 </picture>
+
+For bugs and requests, open an issue in the repo it belongs to.
