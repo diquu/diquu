@@ -12,6 +12,13 @@
 
 small clients, tools, random experiments
 
+## projects
+
+- [unslopped](https://github.com/diquu/unslopped) — one gate for any output a human reads
+- [SSA-Downloader](https://github.com/diquu/SSA-Downloader) — screenshare tool downloader for Windows
+- [FakerFinder](https://github.com/diquu/FakerFinder) — PowerShell screenshare check for a clean PC
+- [ascii-anim](https://github.com/diquu/ascii-anim) — terminal animations in Python, Rust and C++
+
 ## stack
 
 whatever the thing needs
